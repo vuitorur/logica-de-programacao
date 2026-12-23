@@ -12,7 +12,7 @@ Os exercícios atuais são da **aula 06 do curso de Algoritmos do Curso em Víde
 
 ### Exercício em destaque: empréstimo com juros
 
-Arquivo: `aula-06-exercicios-sequenciais/emprestimo.alg`
+Arquivo: `creuzaemprestimo.alg`
 
 O algoritmo lê o valor de um empréstimo, aplica **20% de juros**, lê a quantidade de parcelas e calcula o valor total e o valor de cada parcela. Foi o exercício final da aula, resolvido sem consultar a solução do professor.
 
